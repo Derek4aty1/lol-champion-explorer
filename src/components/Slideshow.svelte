@@ -40,9 +40,11 @@
 
 	let emblaApi: EmblaCarouselType;
 	const options: EmblaOptionsType = { loop: true, duration: 20 };
-	const plugins = autoplay
-		? [Autoplay({ delay: durationMs, stopOnInteraction: false, stopOnMouseEnter: true, stopOnLastSnap: true })]
-		: [];
+	let plugins = $derived(
+		autoplay
+			? [Autoplay({ delay: durationMs, stopOnInteraction: false, stopOnMouseEnter: true, stopOnLastSnap: true })]
+			: []
+	);
 
 	function onEmblaInit(event: CustomEvent<EmblaCarouselType>) {
 		emblaApi = event.detail;

@@ -5,7 +5,7 @@ import { defineConfig } from 'vite';
 export default defineConfig({
 	plugins: [
 		sveltekit({
-			adapter: adapter({}),
+			adapter: adapter({})
 			// More options available here: https://svelte.dev/docs/kit/adapter-vercel
 		})
 	]

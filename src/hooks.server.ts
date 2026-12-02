@@ -1,6 +1,6 @@
 import { redirect } from '@sveltejs/kit';
 import type { Handle } from '@sveltejs/kit/hooks';
-import { championStore, type Champion } from '#lib/stores/champion-store.ts'
+import { championStore, type Champion } from '#lib/stores/champion-store.ts';
 
 let allChampions: Champion[] = [];
 championStore.subscribe((champions) => {
