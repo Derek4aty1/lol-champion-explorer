@@ -1,5 +1,5 @@
-import { DataDragonAPI } from '$lib/services/data-dragon-api.ts';
-import { championStore, type Champion } from '$lib/stores/champion-store.ts';
+import { DataDragonAPI } from '#lib/services/data-dragon-api.ts';
+import { championStore, type Champion } from '#lib/stores/champion-store.ts';
 import { error } from '@sveltejs/kit';
 import { get } from 'svelte/store';
 

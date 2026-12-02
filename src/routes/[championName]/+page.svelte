@@ -1,6 +1,6 @@
 <script lang="ts">
-	import AbilityCard from '$components/AbilityCard.svelte';
-	import Slideshow, { type SlideshowImage } from '$components/Slideshow.svelte';
+	import AbilityCard from '#components/AbilityCard.svelte';
+	import Slideshow, { type SlideshowImage } from '#components/Slideshow.svelte';
 	import { onMount } from 'svelte';
 	import { fade, fly } from 'svelte/transition';
 

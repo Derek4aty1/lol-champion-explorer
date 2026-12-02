@@ -1,5 +1,5 @@
-import { injectSpeedInsights } from '@vercel/speed-insights/sveltekit';
-import { dev } from '$app/environment';
+import { injectSpeedInsights } from '@vercel/speed-insights/sveltekit-next';
+import { dev } from '$app/env';
 import { inject } from '@vercel/analytics';
 
 injectSpeedInsights();

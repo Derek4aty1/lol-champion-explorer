@@ -1,5 +1,5 @@
 <script lang="ts">
-	import PortraitCard from '$components/PortraitCard.svelte';
+	import PortraitCard from '#components/PortraitCard.svelte';
 
 	let { data } = $props();
 
